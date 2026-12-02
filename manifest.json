@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "3.1.7",
+  "versionCode": 28,
+  "versionName": "3.1.9",
   "minApkCode": 15,
-  "notes": "تحديث جميع صور أوراق السيارة بجودة عالية | توحيد حجم الصور لتملأ الإطار بالكامل",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.1.7.zip",
-  "sha256": "9a88b41690dd39d3b71937784f9efeff4a37f0df64d75fa2130b0c04610485b5",
-  "sizeBytes": 945037,
+  "notes": "تحسين شكل إشعارات التطبيق وتنسيقها في سطر واحد أنيق",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.1.9.zip",
+  "sha256": "d0558d3cb87a42cc038ee9bd8444d957e13647180ade9e4b7b767c3841654977",
+  "sizeBytes": 40892,
   "fullReplace": false,
-  "filesCount": 8
+  "filesCount": 2
 }
