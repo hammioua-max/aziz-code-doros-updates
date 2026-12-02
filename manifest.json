@@ -1,0 +1,11 @@
+{
+  "versionCode": 16,
+  "versionName": "3.0.6",
+  "minApkCode": 15,
+  "notes": "Test update: confirms in-app updates work.",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.0.6.zip",
+  "sha256": "f40c160fd527dee3070a969bdd768fe8d539b722375d0aabbe3345aa94b198b7",
+  "sizeBytes": 3693,
+  "fullReplace": false,
+  "filesCount": 1
+}
