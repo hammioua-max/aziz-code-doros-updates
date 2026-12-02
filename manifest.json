@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "3.2.0",
+  "versionCode": 31,
+  "versionName": "3.2.1",
   "minApkCode": 15,
-  "notes": "تصميم زجاجي فاخر جديد (iOS Liquid Glass) للوضعين الليلي والنهاري | تحسين شكل الإشعارات والبطاقات والنوافذ",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.2.0.zip",
-  "sha256": "f70a4c1b5c094b1de551ce79c5d641eb005d24c08d46f13f76158d16018b895c",
-  "sizeBytes": 42798,
+  "notes": "تصميم زجاجي فاخر جديد (iOS Liquid Glass) | نقطة تنبيه وإشعار ذكي عند توفر تحديث جديد | تحسين شكل الإشعارات والبطاقات",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.2.1.zip",
+  "sha256": "5854013121cc790ff457a1d7d8f3d83d080c9449c28a9fd32f62162ffe213124",
+  "sizeBytes": 45902,
   "fullReplace": false,
   "filesCount": 2
 }
