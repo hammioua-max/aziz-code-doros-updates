@@ -1,11 +1,11 @@
 {
-  "versionCode": 39,
-  "versionName": "3.4.5",
+  "versionCode": 40,
+  "versionName": "3.4.6",
   "minApkCode": 15,
-  "notes": "تعميم Lit Edge على جميع أزرار الامتحان والأرقام والشارات في كل الصفحات",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.5.zip",
-  "sha256": "49ef8c689cf563f3d51ba827041b04c06f772f85f5cc4ca064730973847f9503",
-  "sizeBytes": 18646,
+  "notes": "إيقاف الصوت فوراً عند قفل الشاشة أو الخروج للخلفية | تعميم Lit Edge على جميع أزرار وشارات التطبيق",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.6.zip",
+  "sha256": "9deb3c6fa1885a5dac0c4f18e78a53b877c6e033e49b1aa47dd9c3acd8817789",
+  "sizeBytes": 50202,
   "fullReplace": false,
-  "filesCount": 1
+  "filesCount": 2
 }
