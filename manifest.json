@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "3.2.2",
+  "versionCode": 34,
+  "versionName": "3.4.0",
   "minApkCode": 15,
-  "notes": "تصميم زجاجي فاخر جديد (iOS Liquid Glass) | توسيع وتحسين أزرار التدريب السريع ومراجعة الأخطاء | نقطة تنبيه وإشعار ذكي للتحديثات",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.2.2.zip",
-  "sha256": "2cc863f119f53b27cb6fa3cd48f03c750a491af10cdb166b0ae11c5d3752cdbe",
-  "sizeBytes": 46224,
+  "notes": "تصميم زجاجي محسّن (Liquid Glass Lit Edge) بإضاءة حواف واقعية | سلاسة فائقة في التمرير وتأثير ضغط مرن على البطاقات",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.0.zip",
+  "sha256": "475d36b14ce26ab14a4b5e24262aa4528637c6ed6da0fb32de20e604417076aa",
+  "sizeBytes": 48676,
   "fullReplace": false,
   "filesCount": 2
 }
