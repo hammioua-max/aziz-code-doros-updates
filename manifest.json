@@ -1,11 +1,11 @@
 {
-  "versionCode": 36,
-  "versionName": "3.4.2",
+  "versionCode": 37,
+  "versionName": "3.4.3",
   "minApkCode": 15,
-  "notes": "تعميم تصميم Lit Edge الزجاجي على جميع أزرار التطبيق في كل الصفحات",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.2.zip",
-  "sha256": "1fcda64130fb1ea11d22234da05f9f8475b41ab5ca3de23f76c3b0ac4a8671ef",
-  "sizeBytes": 18108,
+  "notes": "تعميم Lit Edge على زر الرجوع والصوت وجميع أزرار التطبيق",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.3.zip",
+  "sha256": "206d6fbba4a0e4baa75619ff3b02dcf648271583ba761fb620d258572f041b7d",
+  "sizeBytes": 18200,
   "fullReplace": false,
   "filesCount": 1
 }
