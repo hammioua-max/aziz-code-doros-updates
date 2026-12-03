@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "3.4.3",
+  "versionCode": 38,
+  "versionName": "3.4.4",
   "minApkCode": 15,
-  "notes": "تعميم Lit Edge على زر الرجوع والصوت وجميع أزرار التطبيق",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.3.zip",
-  "sha256": "206d6fbba4a0e4baa75619ff3b02dcf648271583ba761fb620d258572f041b7d",
-  "sizeBytes": 18200,
+  "notes": "تعميم Lit Edge على جميع الأزرار والشارات وعداد الوقت في الامتحان",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.4.zip",
+  "sha256": "52702a929996d43ba03d1411206899776ccdb410f676e6df779002d34cb7a854",
+  "sizeBytes": 18434,
   "fullReplace": false,
   "filesCount": 1
 }
