@@ -1,11 +1,11 @@
 {
-  "versionCode": 34,
-  "versionName": "3.4.0",
+  "versionCode": 36,
+  "versionName": "3.4.2",
   "minApkCode": 15,
-  "notes": "تصميم زجاجي محسّن (Liquid Glass Lit Edge) بإضاءة حواف واقعية | سلاسة فائقة في التمرير وتأثير ضغط مرن على البطاقات",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.0.zip",
-  "sha256": "475d36b14ce26ab14a4b5e24262aa4528637c6ed6da0fb32de20e604417076aa",
-  "sizeBytes": 48676,
+  "notes": "تعميم تصميم Lit Edge الزجاجي على جميع أزرار التطبيق في كل الصفحات",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.2.zip",
+  "sha256": "1fcda64130fb1ea11d22234da05f9f8475b41ab5ca3de23f76c3b0ac4a8671ef",
+  "sizeBytes": 18108,
   "fullReplace": false,
-  "filesCount": 2
+  "filesCount": 1
 }
