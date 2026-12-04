@@ -1,11 +1,11 @@
 {
-  "versionCode": 51,
-  "versionName": "3.4.17",
-  "minApkCode": 15,
-  "notes": "صور الدروس كاملة بلا إطار أبيض | ترتيب الشعار | حول التطبيق ومعلومات التواصل",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.17.zip",
-  "sha256": "91a9c1c7117259f1a1d0068b16cf4794911fddfbbedd9b1405e5c0cc83df087c",
-  "sizeBytes": 130886,
+  "versionCode": 53,
+  "versionName": "3.4.19",
+  "minApkCode": 52,
+  "notes": "ترتيب الصفحة الرئيسية وإضافة حركة دخول خفيفة ونقل حول التطبيق لأسفل الصفحة",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.19.zip",
+  "sha256": "f26466ea08b627dcc27e778998d243e971d2699f3dbef670658b7eb4fcd2a5f1",
+  "sizeBytes": 4731,
   "fullReplace": false,
-  "filesCount": 14
+  "filesCount": 1
 }
