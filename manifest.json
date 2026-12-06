@@ -1,11 +1,11 @@
 {
-  "versionCode": 53,
-  "versionName": "3.4.19",
+  "versionCode": 54,
+  "versionName": "3.4.20",
   "minApkCode": 52,
-  "notes": "ترتيب الصفحة الرئيسية وإضافة حركة دخول خفيفة ونقل حول التطبيق لأسفل الصفحة",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.19.zip",
-  "sha256": "f26466ea08b627dcc27e778998d243e971d2699f3dbef670658b7eb4fcd2a5f1",
-  "sizeBytes": 4731,
+  "notes": "استئناف الامتحان والتدريب السريع من السؤال الذي توقفت عنده",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.20.zip",
+  "sha256": "2f3f184992f10b61bcdc58a9ca686b51e8ce3ff7bc5a47b71b3227167a1d9c22",
+  "sizeBytes": 23106,
   "fullReplace": false,
-  "filesCount": 1
+  "filesCount": 3
 }
