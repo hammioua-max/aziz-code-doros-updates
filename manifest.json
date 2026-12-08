@@ -1,11 +1,11 @@
 {
-  "versionCode": 56,
-  "versionName": "3.4.22",
+  "versionCode": 57,
+  "versionName": "3.4.23",
   "minApkCode": 52,
-  "notes": "إضافة فيديو افتتاح AZIZ CODE بالصوت عند فتح التطبيق",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.22.zip",
-  "sha256": "dc856ea197781f3eb6596e03f142aa9fdf7c634d68b2a496e315bbcaebc19738",
-  "sizeBytes": 758213,
+  "notes": "تطوير مقدمة التطبيق الأصلية وإضافة حركية السيارة والكتابة",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.23.zip",
+  "sha256": "c5fb564344bb40172db1dd8e5c1994ff2d76f983e03d236b064297c1e93ae31f",
+  "sizeBytes": 1349547,
   "fullReplace": false,
-  "filesCount": 5
+  "filesCount": 7
 }
