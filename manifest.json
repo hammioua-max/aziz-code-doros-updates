@@ -1,11 +1,11 @@
 {
-  "versionCode": 54,
-  "versionName": "3.4.20",
+  "versionCode": 56,
+  "versionName": "3.4.22",
   "minApkCode": 52,
-  "notes": "استئناف الامتحان والتدريب السريع من السؤال الذي توقفت عنده",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.20.zip",
-  "sha256": "2f3f184992f10b61bcdc58a9ca686b51e8ce3ff7bc5a47b71b3227167a1d9c22",
-  "sizeBytes": 23106,
+  "notes": "إضافة فيديو افتتاح AZIZ CODE بالصوت عند فتح التطبيق",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.22.zip",
+  "sha256": "dc856ea197781f3eb6596e03f142aa9fdf7c634d68b2a496e315bbcaebc19738",
+  "sizeBytes": 758213,
   "fullReplace": false,
-  "filesCount": 3
+  "filesCount": 5
 }
