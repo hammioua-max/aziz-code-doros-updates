@@ -1,11 +1,11 @@
 {
-  "versionCode": 58,
-  "versionName": "3.4.24",
-  "minApkCode": 52,
+  "versionCode": 60,
+  "versionName": "3.4.26",
+  "minApkCode": 59,
   "notes": "تحسينات عامة على تجربة الاستخدام.",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.24.zip",
-  "sha256": "1f7acc4dce5f57a6afad61c94494dd1936784364506672627bb09b2c1381dd9f",
-  "sizeBytes": 1351058,
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.26.zip",
+  "sha256": "303e3be1235f1f9ca10ff1f3722ef757a31f7173abb3e8ef26cc35914bd425b8",
+  "sizeBytes": 4909,
   "fullReplace": false,
-  "filesCount": 8
+  "filesCount": 1
 }
