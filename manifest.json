@@ -1,11 +1,11 @@
 {
-  "versionCode": 57,
-  "versionName": "3.4.23",
+  "versionCode": 58,
+  "versionName": "3.4.24",
   "minApkCode": 52,
-  "notes": "تطوير مقدمة التطبيق الأصلية وإضافة حركية السيارة والكتابة",
-  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.23.zip",
-  "sha256": "c5fb564344bb40172db1dd8e5c1994ff2d76f983e03d236b064297c1e93ae31f",
-  "sizeBytes": 1349547,
+  "notes": "إزالة شريط التقدم من المقدمة الأصلية",
+  "zipUrl": "https://raw.githubusercontent.com/hammioua-max/aziz-code-doros-updates/main/updates/update_v3.4.24.zip",
+  "sha256": "1f7acc4dce5f57a6afad61c94494dd1936784364506672627bb09b2c1381dd9f",
+  "sizeBytes": 1351058,
   "fullReplace": false,
-  "filesCount": 7
+  "filesCount": 8
 }
